@@ -1,4 +1,4 @@
-/*CREANDO VARIABLES PARA COLROES*/
+/* CREANDO VARIABLES PARA COLORES */
 :root {
     --rosa-miseriefavorita: hwb(318 26% 13%);
     --cafe-miseriefavorita: #724830;
@@ -6,17 +6,14 @@
     --claro: hsla(200, 30%, 92%, 0.959);
 }
 
-/*FONDO DE TODA LA PAGINA*/
+/* FONDO DE TODA LA PÁGINA */
 body {
-    background-color: var(--cafe-miseriefavorita);
+    background-color: #b9e6a8;
     margin: 0;
     min-height: 100vh;
-
-
 }
 
-
-/*DANDO ESTILO A LAS OPCIONES DEL MENU*/
+/* DANDO ESTILO A LAS OPCIONES DEL MENÚ */
 nav a {
     color: var(--oscuro);
     text-decoration: none;
@@ -27,20 +24,19 @@ nav a {
     transition: all 0.3s ease;
 }
 
-/*HOVER ES CUANDO COLOCAMOS EL MOUSE SOBRE UN ELEMENTO*/
+/* HOVER ES CUANDO COLOCAMOS EL MOUSE SOBRE UN ELEMENTO */
 nav a:hover {
     background-color: hsl(88, 65%, 49%);
     color: white;
 }
 
-/*AGREGAR ESTILOS A LAS ETIQUETAS H1, H2 Y H3*/
-h1, p, h3 {
+/* AGREGAR ESTILOS A LAS ETIQUETAS H1, H2 Y H3 */
+h1, h2, h3, p {
     color: white;
     font-weight: bold;
-
 }
 
-/*ESTILOS DEL HEADER DE SERIE FAVORITA*/
+/* ESTILOS DEL HEADER DE SERIE FAVORITA */
 .header-seriefavorita {
     background-color: var(--cafe-miseriefavorita);
     padding: 40px 20px;
@@ -49,24 +45,61 @@ h1, p, h3 {
     margin-bottom: 30px;
 }
 
-/*ESTILOS DE LA IMAGEN DE SERIE FAVORITA*/
+/* ESTILOS DE LA IMAGEN DE SERIE FAVORITA */
 .img-seriefavorita {
-    border: 4px solid var(--rosa-miseriefavorita);
-    box-shadow: 0 4px 15px rgba(198, 47, 236, 0.4);
+    border: 4px solid #7fbf4f;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
     border-radius: 10px;
     transition: transform 0.3s ease;
+    background-color: #8bcf5a;
+    padding: 8px;
+    max-width: 420px;
+    width: 100%;
 }
 
 .img-seriefavorita:hover {
-    transform: scale(1.03); 
+    transform: scale(1.03);
     box-shadow: 0 6px 20px rgba(198, 47, 236, 0.6);
-    /Efecto sutil al pasar el mouse/
 }
 
- hr {
+.card-personaje {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #a6d97a;
+    border: none;
+}
+
+.card-personaje img {
+    background-color: #8bcf5a;
+    padding: 8px;
+    max-width: 85%;
+    margin: 0 auto;
+    display: block;
+}
+
+.card-personaje .card-body {
+    background-color: #8bcf5a;
+    color: #fff;
+}
+
+.card-personaje:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+hr {
     border: 0;
     height: 3px;
-    background-color: var(--rosa-miseriefavorita);
+    background-color: #6fa94a;
     opacity: 1;
- 
+}
+
+footer {
+    background-color: #724830;
+    color: white;
+    padding: 15px 0;
+}
+
+footer p {
+    color: white;
+    margin: 0;
 }

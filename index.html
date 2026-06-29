@@ -1,20 +1,17 @@
 <!DOCTYPE html>
- <html lang="es">
-
-    <meta charset="UFT-8">
-    
-    <meta name="viewport"content="width = device-width,initial-scale=1.0">
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi serie favorita</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <!--MENU DE NAVEGACION-->
-
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
-            <a class="navbar-brand" href="#">Inicio</a>
+            <a class="navbar-brand" href="index.html">Inicio</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -22,13 +19,19 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="pages/registro.html">registro</a>
+                        <a class="nav-link active" aria-current="page" href="pages/registro.html">Registro</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="pages/ChoiWoo-shik.html">ChoiWoo-shik</a>
+                        <a class="nav-link" href="pages/ChoiWoo-shik.html">Choi Woo-shik</a>
                     </li>
-                    <li>
-                        <a class="nav-link" href="pages/Kim Sung-cheol.html">kim Sung-cheol</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/Kim Sung-cheol.html">Kim Sung-cheol</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/KimDa-mi.html">Kim Da-mi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/RohJeong-eui.html">Roh Jeong-eui</a>
                     </li>
                 </ul>
             </div>
@@ -37,26 +40,67 @@
 
     <header class="header-seriefavorita text-center">
         <div class="container">
-        <h1 class="display-4">Bienvenido a aquel año nuestro</h1>
-        <hr>
-        <p>
-           El centro de información definitivo sobre los habitantes actores sur coreanos<strong> De aquel año nuestro</strong><br>
-
-        </p>
-        <img src="img/serie favorita.jpg" alt= "serie favorita" 
-        class="img-seriefavorita mt-3" style="max-width: 500px;">
-         </div>
+            <h1 class="display-4">Bienvenido a aquel año nuestro</h1>
+            <hr>
+            <p>
+                El centro de información definitivo sobre los actores y personajes de <strong>Aquel año nuestro</strong>.
+            </p>
+            <img src="IMG/serie favorita.jpg" alt="serie favorita" class="img-seriefavorita mt-3" style="max-width: 500px;">
+        </div>
     </header>
-   
-    <hr>
-</body>
 
-<footer>
-    <div align="center">
-        <p>Sitio desarollado por <strong>RACHELL BAIRES</strong> - 2026 ©</p>
+    <div class="container py-3">
+        <div class="row g-4 justify-content-center">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card-personaje card h-100 text-center" style="width: 100%;">
+                    <a href="pages/ChoiWoo-shik.html" class="text-decoration-none text-dark">
+                        <img src="IMG/actor1.jpg" class="card-img-top" alt="Choi Woo-sik">
+                        <div class="card-body">
+                            <h5 class="card-title">Choi Woo-sik</h5>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card-personaje card h-100 text-center" style="width: 100%;">
+                    <a href="pages/KimDa-mi.html" class="text-decoration-none text-dark">
+                        <img src="IMG/actor2.jpg" class="card-img-top" alt="Kim Sung-cheol">
+                        <div class="card-body">
+                            <h5 class="card-title">Kim Da-mi</h5>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card-personaje card h-100 text-center" style="width: 100%;">
+                    <a href="pages/RohJeong-eui.html" class="text-decoration-none text-dark">
+                        <img src="IMG/actor3.jpg" class="card-img-top" alt="Kim Da-mi">
+                        <div class="card-body">
+                            <h5 class="card-title">RohJeong-eui</h5>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card-personaje card h-100 text-center" style="width: 100%;">
+                    <a href="pages/Kim Sung-cheol.html" class="text-decoration-none text-dark">
+                        <img src="IMG/actor4.webp" class="card-img-top" alt="Roh Jeong-eui">
+                        <div class="card-body">
+                            <h5 class="card-title">Kim Sung-cheol</h5>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
     </div>
-</footer>
 
+    <hr>
+    <footer>
+        <div align="center">
+            <p>Sitio desarrollado por <strong>Rachell Baires</strong> - 2026 ©</p>
+        </div>
+    </footer>
+</body>
 </html>
 
    
